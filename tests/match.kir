@@ -1,0 +1,18 @@
+def.describe(n) {
+    match. n {
+        0 -> return "zero"
+        1..9 -> return "small"
+        10, 20, 30 -> return "round"
+        -5..-1 -> return "negative"
+        _ -> return "big"
+    }
+}
+each. [0, 7, 20, -3, 99] -> n { print.describe(n) }
+cmd = "stop"
+match. cmd {
+    "go" -> print."going"
+    "stop", "halt" -> {
+        print."stopping"
+        print."stopped"
+    }
+}

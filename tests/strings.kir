@@ -1,0 +1,19 @@
+name = "Ada"
+print."Hello " + name
+print."Welcome, {name}!"
+n = 3
+print."n = {n}, half = {n / 2}, even = {n % 2 == 0}"
+s = ""
+s += "ab"
+s += "cd"
+print.s
+print.len("héllo")
+print.upper("abc") + lower("DEF")
+print.trim("   x   ")
+print.split("a,b,c", ",")
+print.join(["a", "b", "c"], "-")
+print.join([1, 2, 3], " + ")
+print.contains("kirmizi", "miz")
+print."Line1\nLine2\t|"
+print."Braces: \{not code\}"
+print.str(42) + str(1.5) + str(true)

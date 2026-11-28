@@ -1,0 +1,14 @@
+path = "kir_test_temp.txt"
+file.write(path, "hello")
+file.append(path, " world")
+print.file.read(path) ?? "empty"
+print.file.read("does_not_exist.txt") ?? "no file"
+num = int("42") ?? 0
+print.num + 1
+bad = int(" abc ") ?? -1
+print.bad
+print.float("2.5") ?? 0.0
+list = [1, 2, 3]
+print.list[10] ?? 0
+print.list[1] ?? 0
+print.("7" |> int ?? 0) * 2

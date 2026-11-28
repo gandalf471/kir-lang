@@ -1,0 +1,3 @@
+2.5
+25.0
+Error on line 4: percent() needs part >= 0 and part <= total, but it was called with part = 5, total = 4.

@@ -1,0 +1,16 @@
+# Guess the number: input, random, match with ranges, and ?? for bad input.
+secret = random(1, 100)
+tries = 0
+while. true {
+    guess = int(input."Your guess (1-100): ") ?? 0
+    tries += 1
+    match. guess - secret {
+        0 -> {
+            print."Correct! You needed {tries} tries."
+            break
+        }
+        1..5 -> print."A little too high."
+        -5..-1 -> print."A little too low."
+        _ -> if. guess > secret { print."Too high." } else { print."Too low." }
+    }
+}

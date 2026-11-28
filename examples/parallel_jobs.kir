@@ -1,0 +1,16 @@
+# parallel { } runs independent jobs at the same time and waits for all of them.
+# It is safe: functions can't touch outside variables, so jobs can't interfere.
+
+def.slow_square(x) {
+    time.sleep(300)
+    return x * x
+}
+
+t0 = time.ms()
+parallel {
+    a = slow_square(2)
+    b = slow_square(3)
+    c = slow_square(4)
+}
+elapsed = time.ms() - t0
+print."{a} {b} {c} in {elapsed} ms (one after another would take 900 ms)"

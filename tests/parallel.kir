@@ -1,0 +1,27 @@
+def.count_primes(limit) {
+    count = 0
+    2..limit -> n {
+        is_prime = true
+        d = 2
+        while. d * d <= n {
+            if. n % d == 0 {
+                is_prime = false
+                break
+            }
+            d += 1
+        }
+        if. is_prime { count += 1 }
+    }
+    return count
+}
+def.label(x) { return "job {x}" }
+parallel {
+    a = count_primes(1000)
+    b = count_primes(2000)
+    c = label(3)
+}
+print.a
+print.b
+print.c
+results = [100, 200, 300] |>> count_primes
+print.results

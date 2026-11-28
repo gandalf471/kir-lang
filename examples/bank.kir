@@ -1,0 +1,15 @@
+# Contracts with need: a function states what it requires,
+# and kIr. checks it on every call (in both engines).
+
+def.withdraw(balance, amount)
+    need. amount > 0
+    need. amount <= balance
+{
+    return balance - amount
+}
+
+money = 100
+money = withdraw(money, 30)
+print."After withdrawing 30: {money}"
+money = withdraw(money, 500)      # stops here with a clear message
+print."never printed"

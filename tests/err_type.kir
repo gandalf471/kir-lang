@@ -1,0 +1,2 @@
+print."checked before running"
+x = "5" + 1

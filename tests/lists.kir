@@ -1,0 +1,22 @@
+a = [1, 2, 3]
+print.a
+a[1] = 20
+print.a[1]
+print.a[7] ?? 0
+f = [1.5, 2.5]
+print.f
+def.first(x) { return x[0] }
+print.first(a)
+print.len(a)
+b = a
+b[0] = 99
+print.a
+print.b
+a += [4, 5]
+print.a
+print.a + [6]
+words = ["hi", "there"]
+print.words
+nested = [[1, 2], [3]]
+print.nested[1][0]
+print.[1, 2] == [1, 2]

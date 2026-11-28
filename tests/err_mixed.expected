@@ -1,0 +1,1 @@
+Error on line 2: 'count' holds a whole number, so it can't also hold a decimal number. Write 0.0 instead of 0 (or 1.0 instead of 1) to make it a decimal number from the start.

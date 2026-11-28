@@ -1,0 +1,14 @@
+# Text tools: write a file, read it back, split, filter and count.
+def.is_long(w) { return len(w) >= 5 }
+def.shout(w) { return upper(w) + "!" }
+
+file.write("poem.txt", "the quick brown fox jumps over the lazy dog")
+text = file.read("poem.txt") ?? ""
+
+words = split(text, " ")
+print."{len(words)} words"
+print.join(words |? is_long |>> shout, " ")
+
+each. ["fox", "cat"] -> w {
+    if. contains(words, w) { print."found {w}" } else { print."no {w}" }
+}

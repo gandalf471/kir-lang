@@ -1,0 +1,38 @@
+# Counting primes on every CPU core with |>> (parallel map).
+# Try:  python kir.py run examples/primes.kir
+#       python kir.py build examples/primes.kir --run
+
+def.is_prime(n) {
+    if. n < 2 { return false }
+    d = 2
+    while. d * d <= n {
+        if. n % d == 0 { return false }
+        d += 1
+    }
+    return true
+}
+
+# Count the primes in one block of 10 000 numbers.
+def.count_block(start) {
+    count = 0
+    each. start..start + 9999 -> n {
+        if. is_prime(n) { count += 1 }
+    }
+    return count
+}
+
+fix BLOCKS = 200            # 200 blocks = the numbers 0 .. 1 999 999
+starts = 0..BLOCKS - 1 |>> times_10000
+
+def.times_10000(i) { return i * 10000 }
+
+t0 = time.ms()
+one_core = 0
+each. starts -> s { one_core += count_block(s) }
+t1 = time.ms()
+all_cores = sum(starts |>> count_block)
+t2 = time.ms()
+
+print."Primes below 2 000 000: {all_cores}"
+print."One core : {t1 - t0} ms ({one_core} primes)"
+print."All cores: {t2 - t1} ms"

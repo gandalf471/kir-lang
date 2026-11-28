@@ -1,0 +1,16 @@
+x = 5
+if. x > 1 and x < 9 { print."and" }
+if. x > 9 or x == 5 { print."or" }
+if. x > 1 oft x > 2 { print."wrong" } else { print."oft: both true -> false" }
+if. x > 1 oft x > 9 { print."oft: exactly one" }
+if. x == 6 { print."no" } else if. x == 5 { print."else if" } else { print."no" }
+if. x == 5 or x == 1 and x == 2 { print."precedence" }
+ready = x > 3
+print.ready
+print.not ready
+print.true and false
+if. not (x == 1) { print."not" }
+def.is_even(n) { return n % 2 == 0 }
+print.is_even(4)
+flags = [true, false]
+print.flags

@@ -1,0 +1,9 @@
+fix A = 3
+fix B = A + 1
+fix GREETING = "hi"
+print.B
+def.read_const() { return B * 2 }
+print.read_const()
+print.GREETING
+fix local = [1, 2]
+print.local

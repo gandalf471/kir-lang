@@ -1,0 +1,1 @@
+Error on line 2: Undefined variable 'secret'. (Functions can't see outside variables; pass it as a parameter or make it a global 'fix' constant.)

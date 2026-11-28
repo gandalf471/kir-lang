@@ -1,0 +1,14 @@
+def.factorial(n) {
+    if. n <= 1 { return 1 }
+    return n * factorial(n - 1)
+}
+def.add(a, b) { return a + b }
+def.greet(name) { print."Hello, {name}!" }
+fix LIMIT = 4
+print.factorial(5)
+print.add(2, 3) + LIMIT
+greet("Ada")
+print.add("type ", "inference")
+print.add(1.5, 2)
+def.fib(n) { if. n < 2 { return n } return fib(n - 1) + fib(n - 2) }
+print.fib(20)

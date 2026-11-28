@@ -1,0 +1,13 @@
+def.safe_divide(a, b) need. b != 0 {
+    return a / b
+}
+def.percent(part, total)
+    need. total > 0
+    need. part >= 0 and part <= total
+{
+    return part * 100 / total
+}
+print.safe_divide(10, 4)
+print.percent(1, 4)
+print.percent(5, 4)
+print."not reached"

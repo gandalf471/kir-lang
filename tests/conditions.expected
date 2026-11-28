@@ -1,0 +1,12 @@
+and
+or
+oft: both true -> false
+oft: exactly one
+else if
+precedence
+true
+false
+false
+not
+true
+[true, false]

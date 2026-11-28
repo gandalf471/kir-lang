@@ -1,0 +1,11 @@
+n = 0
+while. n < 3 { n += 1 }
+print.n
+repeat. 2 { print."r" }
+1..4 -> i { if. i == 2 { continue } if. i == 4 { break } print.i }
+each. [10, 20] -> x { print.x }
+each. "ok" -> ch { print.ch }
+each. 3..1 -> i { print."never" }
+total = 0
+each. 1..100 -> i { total += i }
+print.total

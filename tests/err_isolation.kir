@@ -1,0 +1,3 @@
+secret = 42
+def.peek() { return secret }
+print.peek()
